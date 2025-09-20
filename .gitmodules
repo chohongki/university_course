@@ -1,0 +1,3 @@
+[submodule "numerical_analysis"]
+	path = numerical_analysis
+	url = https://github.com/chohongki/numerical_analysis.git
